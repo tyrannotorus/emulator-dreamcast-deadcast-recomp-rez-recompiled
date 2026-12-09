@@ -1,7 +1,8 @@
 # Rez recomp module
 
-Rez (United Game Artists, 2001), recompiled for the TrimUI Brick. Deadcast 1.2.1 or newer hosts it when the game's
-Core is set to it: Deadcast's menu, Options and Recomp Store stay Deadcast's, and this module is the game.
+Rez (United Game Artists, 2001), recompiled for the TrimUI Brick and the Anbernic H700 handhelds. Deadcast 1.3.0 or
+newer hosts it when the game's Core is set to it: Deadcast's menu, Options and Recomp Store stay Deadcast's, and this
+module is the game. The RG28XX, whose screen is mounted portrait, is not supported.
 
 ## Supported Formats
 
@@ -19,9 +20,10 @@ are currently not supported.
 ## Features
 
 - **60 fps:** the stages are drawn at 60 frames a second, where the original draws them at 30.
-- **Resolution:** 1024x768 (the Brick's screen) or 640x480, set in Options.
-- **Vibration:** Off, Low, Medium or High, set in Options.
-- **LEDs:** they pulse with the game's vibration.
+- **Resolution:** the screen's own: 1024x768 on the Brick, 640x480 on most H700 handhelds (720x480 on the RG34XX,
+  720x720 on the RG CubeXX, the picture kept 4:3).
+- **Vibration:** Off, Low, Medium or High on the Brick, On or Off on an H700 handheld, set in Options.
+- **LEDs (Brick):** they pulse with the game's vibration.
 - **Controls:** every button can be remapped, set in Options. `module.cfg` declares them; the SDK's README explains how.
 
 ## Files
